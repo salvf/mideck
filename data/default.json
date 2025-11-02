@@ -1,0 +1,32 @@
+{
+  "gridSize": "3x2",
+  "cells": [
+    {
+      "type": "gif",
+      "label": "",
+      "url": "https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExbjNyOWlrODV5NnphMXUzd3pkOXhzNnZ2OG5ydnFsdTRzZHNldml4MiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/hkE6wynetELGa7xOjq/giphy.gif",
+      "startTime": 0,
+      "endTime": 0,
+      "videoMode": "audio"
+    },
+    {
+      "type": "gif",
+      "label": "",
+      "url": "https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExcDR1c3hzaXFzenk1ODkwb240emlsdmhwdHJ6N3phcW9vZzY4cHlleiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/pyHTKJ4G9WGQKd12cl/giphy.gif",
+      "startTime": 0,
+      "endTime": 0,
+      "videoMode": "audio"
+    },
+    {
+      "type": "audio",
+      "label": "",
+      "url": "https://www.youtube.com/watch?v=_vBVGjFdwk4",
+      "startTime": 0,
+      "endTime": 0,
+      "videoMode": "audio"
+    },
+    {},
+    {},
+    {}
+  ]
+}
